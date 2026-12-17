@@ -1,2 +1,101 @@
-# FPGA-Based-Integer-Square-Root-Architectures
-VHDL implementation and comparison of five FPGA architectures for 64-bit integer square-root computation using Newton–Raphson and non-restoring algorithms.
+# FPGA-Based Integer Square-Root Architectures
+
+## Overview
+
+This repository contains the VHDL implementations and testbenches of five different hardware architectures for computing the integer square root of an unsigned 64-bit input.
+
+The project explores two square-root algorithms, Newton–Raphson and non-restoring digit recurrence, implemented using different hardware organisations. The architectures are evaluated through functional simulation and FPGA synthesis.
+
+## Implemented Architectures
+
+| Architecture | Algorithm | Hardware Organisation |
+|---|---|---|
+| Architecture 1 | Newton–Raphson | Sequential |
+| Architecture 2 | Non-restoring | Sequential |
+| Architecture 3 | Non-restoring | Combinational |
+| Architecture 4 | Non-restoring | Pipelined |
+| Architecture 5 | Non-restoring | Structural sequential with shared adder/subtractor and FSM |
+
+## Repository Structure
+
+```text
+sqrt-fpga/
+│
+├── architecture1_newton/
+│   ├── sqrt_arch1.vhd
+│   └── tb_sqrt_arch1.vhd
+│
+├── architecture2_sequential_nr/
+│   ├── sqrt_arch2.vhd
+│   └── tb_sqrt_arch2.vhd
+│
+├── architecture3_combinational_nr/
+│   ├── sqrt_arch3.vhd
+│   └── tb_sqrt_arch3.vhd
+│
+├── architecture4_pipelined_nr/
+│   ├── sqrt_arch4.vhd
+│   └── tb_sqrt_arch4.vhd
+│
+└── architecture5_structural_nr/
+    ├── sqrt_arch5.vhd
+    ├── adder_subtractor.vhd
+    └── tb_sqrt_arch5.vhd
+```
+
+## Design Specifications
+
+- **Input:** 64-bit unsigned integer
+- **Output:** 32-bit unsigned integer
+- **Target FPGA:** Altera Cyclone II EP2C20F484C7
+- **HDL:** VHDL
+
+The expected output is the integer square root:
+
+\[
+Z = \lfloor \sqrt{A} \rfloor
+\]
+
+where \(A\) is the input value and \(Z\) is the largest integer satisfying \(Z^2 \leq A\).
+
+## Functional Verification
+
+Each architecture is accompanied by a VHDL testbench to verify its functionality.
+
+The test vectors include:
+
+| Input (Decimal) | Expected Square Root |
+|---:|---:|
+| 0 | 0 |
+| 1 | 1 |
+| 7 | 2 |
+| 15 | 3 |
+| 512 | 22 |
+| 5,499,030 | 2,345 |
+| 1,194,877,489 | 34,567 |
+
+## Tools Used
+
+- **Vivado:** VHDL simulation and functional verification.
+- **Quartus II 13.0 SP1:** FPGA synthesis and implementation analysis.
+- **Target device:** Altera Cyclone II EP2C20F484C7.
+
+## Evaluation
+
+The five architectures are compared based on:
+
+- Logic element utilisation.
+- Combinational logic and register utilisation.
+- Maximum operating frequency.
+- Timing performance.
+
+The comparison highlights the trade-offs between hardware resource sharing, parallelism, and timing performance.
+
+## Authors
+
+- Hepziba Susan Kirubakaran — CentraleSupélec, Université Paris-Saclay
+- Sibi Selvan Suresh Babu — Télécom Paris, Institut Polytechnique de Paris
+
+## Project Context
+
+This repository accompanies an academic project on FPGA-based integer square-root computation, exploring the impact of algorithm selection and hardware architecture on implementation characteristics.
