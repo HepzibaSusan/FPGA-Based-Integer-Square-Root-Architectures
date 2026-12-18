@@ -1,0 +1,62 @@
+Resource Usage Summary report for ADE_project
+Wed Dec 16 21:03:58 2026
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Resource Usage Summary
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary         ;
++---------------------------------------------+-------+
+; Resource                                    ; Usage ;
++---------------------------------------------+-------+
+; Estimated Total logic elements              ; 6,796 ;
+;                                             ;       ;
+; Total combinational functions               ; 6796  ;
+; Logic element usage by number of LUT inputs ;       ;
+;     -- 4 input functions                    ; 60    ;
+;     -- 3 input functions                    ; 2654  ;
+;     -- <=2 input functions                  ; 4082  ;
+;                                             ;       ;
+; Logic elements by mode                      ;       ;
+;     -- normal mode                          ; 3306  ;
+;     -- arithmetic mode                      ; 3490  ;
+;                                             ;       ;
+; Total registers                             ; 3244  ;
+;     -- Dedicated logic registers            ; 3244  ;
+;     -- I/O registers                        ; 0     ;
+;                                             ;       ;
+; I/O pins                                    ; 99    ;
+; Embedded Multiplier 9-bit elements          ; 0     ;
+; Maximum fan-out node                        ; clk   ;
+; Maximum fan-out                             ; 3244  ;
+; Total fan-out                               ; 24485 ;
+; Average fan-out                             ; 2.41  ;
++---------------------------------------------+-------+
+
+
