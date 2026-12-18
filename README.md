@@ -51,12 +51,21 @@ sqrt-fpga/
 - **HDL:** VHDL
 
 The expected output is the integer square root:
+The expected output is the integer square root:
 
-\[
+$$
 Z = \lfloor \sqrt{A} \rfloor
-\]
+$$
 
-where \(A\) is the input value and \(Z\) is the largest integer satisfying \(Z^2 \leq A\).
+where:
+
+(A) is the unsigned input value.
+
+(Z) is the largest integer satisfying:
+
+$$
+Z^2 \leq A < (Z+1)^2
+$$
 
 ## Functional Verification
 
