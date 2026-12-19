@@ -18,43 +18,52 @@ The project explores two square-root algorithms, Newton–Raphson and non-restor
 
 ## Repository Structure
 
-```
-sqrt-fpga/
+
+FPGA-Based-Integer-Square-Root-Architectures/
 │
 ├── Architecture_1_Newton/
 │   ├── sqrt1.vhd
 │   ├── testbench.vhd
-│   ├── simlog.txt
-│   └── ADE_project-Resource Usage Summary.rpt
+│   ├── RTL_netlist_sqrt_arch1.jpeg
+│   ├── Simulation_sqrt_arch1.png
+│   ├── ADE_project-Resource Usage Summary.rpt
+│   └── simlog.txt
 │
 ├── Architecture_2_Non_Restoring/
 │   ├── sqrt2.vhd
 │   ├── testbench.vhd
+│   ├── RTL_netlist_sqrt_arch2.jpeg
+│   ├── Simulation_sqrt_arch2.png
 │   └── Arch2-Resource Usage Summary.rpt
 │
 ├── Architecture_3_Combinational/
 │   ├── sqrt3.vhd
 │   ├── testbench.vhd
-│   ├── simlog.txt
-│   └── ADE_project-Resource Usage Summary.rpt
+│   ├── RTL_netlist_sqrt_arch3.jpeg
+│   ├── Simulation_sqrt_arch3.png
+│   ├── ADE_project-Resource Usage Summary.rpt
+│   └── simlog.txt
 │
 ├── Architecture_4_Pipeline/
 │   ├── sqrt4.vhd
 │   ├── testbench.vhd
+│   ├── RTL_netlist_sqrt_arch4.jpeg
+│   ├── Simulation_sqrt_arch4.png
 │   └── ADE_project-Resource Usage Summary.rpt
 │
 ├── Architecture_5_Structural/
 │   ├── sqrt_arch5.vhd
 │   ├── adder_subtractor.vhd
 │   ├── testbench5.vhd
-│   ├── Simulation_arch5.png
+│   ├── RTL_netlist_sqrt_arch5.jpeg
+│   ├── Simulation_sqrt_arch5.png
 │   └── ADE_project-Resource Usage Summary.rpt
 │
 ├── ADE_Architecture_Resource_Comparison.xlsx
 ├── Timing_Comparison_All_Architectures.xlsx
 ├── constraint.sdc
 └── README.md
-```
+
 
 **Note:** Simulation logs, waveform images, and synthesis reports are included where available. Each architecture folder contains its corresponding VHDL implementation and testbench.
 ## Design Specifications
