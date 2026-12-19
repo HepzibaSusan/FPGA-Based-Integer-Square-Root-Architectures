@@ -18,7 +18,7 @@ The project explores two square-root algorithms, Newton–Raphson and non-restor
 
 ## Repository Structure
 
-
+```text
 FPGA-Based-Integer-Square-Root-Architectures/
 │
 ├── Architecture_1_Newton/
@@ -63,9 +63,10 @@ FPGA-Based-Integer-Square-Root-Architectures/
 ├── Timing_Comparison_All_Architectures.xlsx
 ├── constraint.sdc
 └── README.md
-
+```
 
 **Note:** Simulation logs, waveform images, and synthesis reports are included where available. Each architecture folder contains its corresponding VHDL implementation and testbench.
+
 ## Design Specifications
 
 - **Input:** 64-bit unsigned integer
@@ -74,17 +75,14 @@ FPGA-Based-Integer-Square-Root-Architectures/
 - **HDL:** VHDL
 
 The expected output is the integer square root:
-The expected output is the integer square root:
 
 $$
 Z = \lfloor \sqrt{A} \rfloor
 $$
 
 where:
-
-(A) is the unsigned input value.
-
-(Z) is the largest integer satisfying:
+- $A$ is the unsigned input value.
+- $Z$ is the largest integer satisfying:
 
 $$
 Z^2 \leq A < (Z+1)^2
@@ -106,6 +104,8 @@ The test vectors include:
 | 5,499,030 | 2,345 |
 | 1,194,877,489 | 34,567 |
 
+Simulation waveforms are included in the respective architecture folders.
+
 ## Tools Used
 
 - **Vivado:** VHDL simulation and functional verification.
@@ -121,12 +121,12 @@ The five architectures are compared based on:
 - Maximum operating frequency.
 - Timing performance.
 
-The comparison highlights the trade-offs between hardware resource sharing, parallelism, and timing performance.
+The comparison highlights the trade-offs between hardware resource sharing, parallelism, and timing performance. The resource and timing comparison spreadsheets are included in the repository.
 
 ## Authors
 
-- Hepziba Susan Kirubakaran — CentraleSupélec, Université Paris-Saclay
-- Sibi Selvan Suresh Babu — Télécom Paris, Institut Polytechnique de Paris
+- **Hepziba Susan Kirubakaran** — CentraleSupélec, Université Paris-Saclay
+- **Sibi Selvan Suresh Babu** — Télécom Paris, Institut Polytechnique de Paris
 
 ## Project Context
 
